@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mbongeni Digital Solutions - Professional Web Development Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Mbongeni Digital Solutions</div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Professional Web Development Solutions</h1>
+                <p>Specializing in Backend Operations & Full-Stack Development</p>
+                <a href="#contact" class="cta-button">Get Started Today</a>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card" onclick="openModal('webAppModal')">
+                        <div class="service-icon">🚀</div>
+                        <h3>Web Application Development</h3>
+                        <p>Custom web applications built with modern technologies and best practices.</p>
+                    </div>
+
+                    <div class="service-card" onclick="openModal('websiteModal')">
+                        <div class="service-icon">🌐</div>
+                        <h3>Website Development</h3>
+                        <p>Professional websites that are responsive, fast, and user-friendly.</p>
+                    </div>
+
+                    <div class="service-card" onclick="openModal('designModal')">
+                        <div class="service-icon">🎨</div>
+                        <h3>Simple Designs</h3>
+                        <p>Clean, modern designs that focus on user experience and functionality.</p>
+                    </div>
+
+                    <div class="service-card" onclick="openModal('managementModal')">
+                        <div class="service-icon">⚙️</div>
+                        <h3>Site Management</h3>
+                        <p>Ongoing maintenance, updates, and optimization for your web presence.</p>
+                    </div>
+
+                    <div class="service-card" onclick="openModal('githubModal')">
+                        <div class="service-icon">📋</div>
+                        <h3>GitHub Setup</h3>
+                        <p>Version control setup, repository management, and deployment workflows.</p>
+                    </div>
+
+                    <div class="service-card" onclick="openModal('backendModal')">
+                        <div class="service-icon">🔧</div>
+                        <h3>Backend Operations</h3>
+                        <p>Server setup, database management, and backend infrastructure solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Ready to Get Started?</h2>
+                <p>Let's discuss your project and bring your ideas to life!</p>
+                <div class="contact-options">
+                    <a href="mailto:contact@mbongenismooth.com" class="contact-btn">
+                        📧 Email Us
+                    </a>
+                    <a href="https://wa.me/27123456789" class="contact-btn" target="_blank">
+                        📱 WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Mbongeni Smooth Digital Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="webAppModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('webAppModal')">&times;</span>
+            <h3>Web Application Development</h3>
+            <p>I specialize in building robust web applications using modern frameworks and technologies. From concept to deployment, I handle the entire development lifecycle including:</p>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>Custom backend API development</li>
+                <li>Database design and optimization</li>
+                <li>User authentication and security</li>
+                <li>Performance optimization</li>
+                <li>Cloud deployment and scaling</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="websiteModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('websiteModal')">&times;</span>
+            <h3>Website Development</h3>
+            <p>Professional website development services that combine functionality with great design. I create websites that are:</p>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>Fully responsive across all devices</li>
+                <li>SEO optimized for better visibility</li>
+                <li>Fast loading and performance optimized</li>
+                <li>Easy to maintain and update</li>
+                <li>Built with modern web standards</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="designModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('designModal')">&times;</span>
+            <h3>Simple Designs</h3>
+            <p>I believe in the power of simplicity. My design approach focuses on:</p>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>Clean, intuitive user interfaces</li>
+                <li>Consistent branding and visual identity</li>
+                <li>User-centered design principles</li>
+                <li>Accessibility and usability</li>
+                <li>Modern, professional aesthetics</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="managementModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('managementModal')">&times;</span>
+            <h3>Site Management</h3>
+            <p>Keep your website running smoothly with comprehensive management services:</p>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>Regular updates and security patches</li>
+                <li>Performance monitoring and optimization</li>
+                <li>Content updates and modifications</li>
+                <li>Backup and disaster recovery</li>
+                <li>Technical support and troubleshooting</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="githubModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('githubModal')">&times;</span>
+            <h3>GitHub Setup</h3>
+            <p>Professional version control and deployment setup services:</p>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>Repository setup and organization</li>
+                <li>Branching strategies and workflows</li>
+                <li>Automated deployment pipelines</li>
+                <li>Code review processes</li>
+                <li>Team collaboration setup</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="backendModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('backendModal')">&times;</span>
+            <h3>Backend Operations</h3>
+            <p>Comprehensive backend solutions that power your applications:</p>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>Server setup and configuration</li>
+                <li>Database design and management</li>
+                <li>API development and integration</li>
+                <li>Security implementation</li>
+                <li>Performance optimization and scaling</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
